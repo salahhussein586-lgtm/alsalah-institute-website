@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://al-salahinstitute.com/sitemap-index.xml
+Sitemap: https://al-salahinstitute.com/sitemap.xml
